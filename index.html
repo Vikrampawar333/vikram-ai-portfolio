@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vikram — AI Automation Engineer</title>
+  <meta name="description" content="AI Automation Engineer building AI agents, chatbots and no-code/low-code automation systems with n8n, Make.com, OpenAI and Python." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-page="home">
+
+  <!-- ===== PRELOADER ===== -->
+  <div id="preloader">
+    <div class="pre-inner">
+      <span class="pre-logo">V<span class="grad-text">.</span>AI</span>
+      <div class="pre-bar"><span></span></div>
+    </div>
+  </div>
+
+  <!-- ===== CUSTOM CURSOR ===== -->
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="container nav-wrap">
+      <a href="index.html" class="logo">Vikram<span class="grad-text">.ai</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+        <li class="nav-cta-mobile"><a href="#contact" class="btn btn-primary btn-sm">Hire Me</a></li>
+      </ul>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle light/dark mode"><i class="fa-solid fa-sun"></i></button>
+      <a href="#contact" class="btn btn-primary btn-sm nav-cta">Hire Me</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <header class="hero" id="home">
+    <canvas id="bg3d" data-density="140"></canvas>
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="hero-grid-overlay"></div>
+
+    <div class="container hero-content">
+      <p class="hero-eyebrow reveal"><span class="badge-dot"></span> Available for freelance projects</p>
+
+      <h1 class="hero-title">
+        <span class="line">Architecting <span class="grad-text">Autonomous AI</span></span>
+        <span class="line">&amp; <span class="grad-text">Production LLM</span></span>
+        <span class="line">Systems.</span>
+      </h1>
+
+      <div class="hero-sub reveal">
+        <p class="typed-wrap">
+          <span class="typed-prefix">Specialized in</span>
+          <span id="typed" data-words='["autonomous AI agents & LLM workflows","diffusion-based image generation agents","real-time Meta API & webhook pipelines","RAG systems with LangChain & FAISS","FastAPI backends & Python automation"]'></span><span class="type-cursor">|</span>
+        </p>
+      </div>
+
+      <div class="hero-actions reveal">
+        <a href="#projects" class="btn btn-primary"><i class="fa-solid fa-rocket"></i> View My Work</a>
+        <a href="#contact" class="btn btn-ghost"><i class="fa-regular fa-paper-plane"></i> Let's Talk</a>
+      </div>
+
+      <div class="hero-socials reveal">
+        <a href="https://linkedin.com/in/vikram-pawar333" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="https://github.com/Vikrampawar333" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="mailto:pawarvicky442@gmail.com" aria-label="Email"><i class="fa-regular fa-envelope"></i></a>
+      </div>
+    </div>
+
+    <a href="#stats" class="scroll-indicator" aria-label="Scroll down">
+      <span></span>
+    </a>
+  </header>
+
+  <!-- ===== STATS ===== -->
+  <section class="section stats-section" id="stats">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat reveal">
+          <h3><span data-count="25">0</span>+</h3>
+          <p>Projects Delivered</p>
+        </div>
+        <div class="stat reveal">
+          <h3><span data-count="1000">0</span>+</h3>
+          <p>Hours Saved for Clients</p>
+        </div>
+        <div class="stat reveal">
+          <h3><span data-count="15">0</span>+</h3>
+          <p>Happy Clients</p>
+        </div>
+        <div class="stat reveal">
+          <h3><span data-count="40">0</span>+</h3>
+          <p>Workflows Automated</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MARQUEE ===== -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>AI AGENTS <i>✦</i> n8n <i>✦</i> OPENAI <i>✦</i> MAKE.COM <i>✦</i> LANGCHAIN <i>✦</i> PYTHON <i>✦</i> RAG <i>✦</i> ZAPIER <i>✦</i> GPT-4 <i>✦</i> WEBHOOKS <i>✦</i></span>
+      <span>AI AGENTS <i>✦</i> n8n <i>✦</i> OPENAI <i>✦</i> MAKE.COM <i>✦</i> LANGCHAIN <i>✦</i> PYTHON <i>✦</i> RAG <i>✦</i> ZAPIER <i>✦</i> GPT-4 <i>✦</i> WEBHOOKS <i>✦</i></span>
+    </div>
+  </div>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-eyebrow"><i class="fa-solid fa-user-astronaut"></i> Who I Am</span>
+        <h2>About <span class="grad-text">Me</span></h2>
+        <p>The engineer behind the automations.</p>
+      </div>
+
+      <div class="bio-grid">
+        <div class="bio-photo reveal" data-tilt>
+          <div class="photo-frame">
+            <img src="assets/vikram.jpg" alt="Vikram Pawar" style="width: 100%; height: 100%; object-fit: cover; object-position: top center; border-radius: inherit;" />
+          </div>
+          <div class="floating-badge glass">
+            <i class="fa-solid fa-bolt"></i>
+            <div><strong>3+ Years</strong><span>Automation Experience</span></div>
+          </div>
+        </div>
+
+        <div class="bio-text reveal">
+          <h2>AI Automation Engineer who <span class="grad-text">ships results</span>, not just code.</h2>
+          <p>
+            I'm Vikram — an AI Automation Engineer who helps businesses stop drowning in repetitive work.
+            I design and build systems where AI does the heavy lifting: chatbots that actually solve problems,
+            workflows that run 24/7 without supervision, and pipelines that turn messy data into clean decisions.
+          </p>
+          <p>
+            My approach is simple: <strong>automate anything done more than twice.</strong>
+            I've delivered 25+ projects across support, sales, operations and marketing — combining
+            LLMs (OpenAI, LangChain, RAG) with automation platforms (n8n, Make.com, Zapier) and custom Python.
+          </p>
+
+          <ul class="quick-facts">
+            <li><i class="fa-solid fa-location-dot"></i> Pune, India · Working Worldwide (Remote)</li>
+            <li><i class="fa-solid fa-briefcase"></i> Available for Freelance &amp; Agency Partnerships</li>
+            <li><i class="fa-solid fa-language"></i> English (Fluent) · Hindi (Fluent) · Marathi (Native)</li>
+            <li><i class="fa-solid fa-bolt"></i> End-to-End AI Systems · Fast Turnaround</li>
+          </ul>
+
+          <div class="bio-actions">
+            <a href="#contact" class="btn btn-primary"><i class="fa-solid fa-handshake"></i> Work With Me</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS ===== -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-eyebrow"><i class="fa-solid fa-screwdriver-wrench"></i> My Toolbox</span>
+        <h2>Skills &amp; <span class="grad-text">Tech Stack</span></h2>
+        <p>The tools I use daily to turn chaos into systems.</p>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-card glass reveal">
+          <h3><i class="fa-solid fa-brain"></i> Generative AI &amp; Agents</h3>
+          <div class="skill"><div class="skill-top"><span>LLMs &amp; Autonomous AI Agents</span><span>95%</span></div><div class="skill-bar"><span data-level="95"></span></div></div>
+          <div class="skill"><div class="skill-top"><span>LangChain / RAG Architecture</span><span>90%</span></div><div class="skill-bar"><span data-level="90"></span></div></div>
+          <div class="skill"><div class="skill-top"><span>Prompt Engineering</span><span>95%</span></div><div class="skill-bar"><span data-level="95"></span></div></div>
+          <div class="skill"><div class="skill-top"><span>OpenAI API / Hugging Face</span><span>88%</span></div><div class="skill-bar"><span data-level="88"></span></div></div>
+        </div>
+
+        <div class="skill-card glass reveal">
+          <h3><i class="fa-solid fa-wand-magic-sparkles"></i> Vision AI &amp; Multimodal</h3>
+          <div class="skill"><div class="skill-top"><span>Text-to-Image Synthesis</span><span>90%</span></div><div class="skill-bar"><span data-level="90"></span></div></div>
+          <div class="skill"><div class="skill-top"><span>Latent Diffusion Models</span><span>88%</span></div><div class="skill-bar"><span data-level="88"></span></div></div>
+          <div class="skill"><div class="skill-top"><span>Diffusion Pipelines &amp; Tuning</span><span>85%</span></div><div class="skill-bar"><span data-level="85"></span></div></div>
+          <div class="skill"><div class="skill-top"><span>Multimodal APIs</span><span>85%</span></div><div class="skill-bar"><span data-level="85"></span></div></div>
+        </div>
+
+        <div class="skill-card glass reveal">
+          <h3><i class="fa-solid fa-code"></i> AI Backend &amp; Dev Tools</h3>
+          <div class="skill"><div class="skill-top"><span>Python / FastAPI / Flask</span><span>92%</span></div><div class="skill-bar"><span data-level="92"></span></div></div>
+          <div class="skill"><div class="skill-top"><span>Meta Graph API / Webhooks / SSE</span><span>90%</span></div><div class="skill-bar"><span data-level="90"></span></div></div>
+          <div class="skill"><div class="skill-top"><span>SQL / SQLite</span><span>85%</span></div><div class="skill-bar"><span data-level="85"></span></div></div>
+          <div class="skill"><div class="skill-top"><span>Git / Docker / Postman</span><span>85%</span></div><div class="skill-bar"><span data-level="85"></span></div></div>
+        </div>
+
+        <div class="skill-card glass reveal">
+          <h3><i class="fa-solid fa-chart-line"></i> ML, NLP &amp; Data Science</h3>
+          <div class="skill"><div class="skill-top"><span>NLP &amp; Vector Search (FAISS/Chroma)</span><span>85%</span></div><div class="skill-bar"><span data-level="85"></span></div></div>
+          <div class="skill"><div class="skill-top"><span>Scikit-Learn / PyTorch (Basics)</span><span>82%</span></div><div class="skill-bar"><span data-level="82"></span></div></div>
+          <div class="skill"><div class="skill-top"><span>Pandas / NumPy / EDA</span><span>88%</span></div><div class="skill-bar"><span data-level="88"></span></div></div>
+          <div class="skill"><div class="skill-top"><span>Supervised &amp; Unsupervised ML</span><span>85%</span></div><div class="skill-bar"><span data-level="85"></span></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== VISION & MISSION ===== -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-eyebrow"><i class="fa-solid fa-compass"></i> Purpose</span>
+        <h2>Vision &amp; <span class="grad-text">Mission</span></h2>
+        <p>Why I build AI systems and where I'm headed.</p>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-card glass reveal" data-tilt>
+          <div class="service-icon"><i class="fa-solid fa-eye"></i></div>
+          <h3>My Vision</h3>
+          <p>To make intelligent, autonomous AI systems accessible to every growing business — turning complex workflows into effortless, reliable automation that scales without adding operational overhead.</p>
+        </div>
+
+        <div class="service-card glass reveal" data-tilt>
+          <div class="service-icon"><i class="fa-solid fa-bullseye"></i></div>
+          <h3>My Mission</h3>
+          <p>To engineer production-ready AI agents, conversational assistants, and real-time data pipelines that solve real-world problems across industries — delivering measurable speed, accuracy, and ROI.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SERVICES ===== -->
+  <section class="section" id="services">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-eyebrow"><i class="fa-solid fa-bolt"></i> What I Do</span>
+        <h2>Services that save <span class="grad-text">time & money</span></h2>
+        <p>From idea to a fully automated system — I handle strategy, build, and deployment.</p>
+      </div>
+
+      <div class="services-grid">
+        <article class="service-card glass reveal" data-tilt>
+          <div class="service-icon"><i class="fa-solid fa-robot"></i></div>
+          <h3>AI Chatbots & Agents</h3>
+          <p>Custom GPT-powered assistants trained on your business data — for support, sales and internal ops.</p>
+          <div class="mini-tags"><span>OpenAI</span><span>GPT-4</span><span>LangChain</span><span>WhatsApp</span><span>Meta API</span><span>Web Chat</span></div>
+        </article>
+
+        <article class="service-card glass reveal" data-tilt>
+          <div class="service-icon"><i class="fa-solid fa-diagram-project"></i></div>
+          <h3>Workflow Automation</h3>
+          <p>End-to-end automations connecting your CRM, sheets, emails and 500+ apps — zero manual work.</p>
+          <div class="mini-tags"><span>n8n</span><span>Make.com</span><span>Zapier</span><span>FastAPI</span><span>Power Automate</span><span>Cron</span></div>
+        </article>
+
+        <article class="service-card glass reveal" data-tilt>
+          <div class="service-icon"><i class="fa-solid fa-brain"></i></div>
+          <h3>RAG & Knowledge Bases</h3>
+          <p>Chat with your documents. Semantic search + LLM pipelines over PDFs, wikis and databases.</p>
+          <div class="mini-tags"><span>LangChain</span><span>FAISS</span><span>Chroma</span><span>Pinecone</span><span>Hugging Face</span><span>Embeddings</span></div>
+        </article>
+
+        <article class="service-card glass reveal" data-tilt>
+          <div class="service-icon"><i class="fa-solid fa-plug-circle-bolt"></i></div>
+          <h3>API & Custom Integrations</h3>
+          <p>Custom Python scripts, webhooks, scraping bots and anything-with-anything integrations.</p>
+          <div class="mini-tags"><span>Python</span><span>FastAPI</span><span>Flask</span><span>REST APIs</span><span>Webhooks</span><span>Postman</span></div>
+        </article>
+
+        <article class="service-card glass reveal" data-tilt>
+          <div class="service-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+          <h3>Vision AI &amp; Image Generation</h3>
+          <p>Autonomous text-to-image pipelines, latent diffusion tuning, and multimodal AI workflows for digital assets.</p>
+          <div class="mini-tags"><span>Latent Diffusion</span><span>Hugging Face</span><span>Stable Diffusion</span><span>OpenCV</span><span>Pillow</span><span>Multimodal</span></div>
+        </article>
+
+        <article class="service-card glass reveal" data-tilt>
+          <div class="service-icon"><i class="fa-solid fa-chart-line"></i></div>
+          <h3>Data Analysis &amp; Insights</h3>
+          <p>Data cleaning, exploratory analysis, sales trend mapping, and statistical reporting for smarter business decisions.</p>
+          <div class="mini-tags"><span>Python</span><span>Pandas</span><span>NumPy</span><span>SQL</span><span>Excel</span><span>Power BI</span></div>
+        </article>
+
+        <article class="service-card glass reveal" data-tilt>
+          <div class="service-icon"><i class="fa-solid fa-microchip"></i></div>
+          <h3>ML &amp; Predictive Modeling</h3>
+          <p>Custom classification, regression, clustering, and NLP sentiment analysis models tailored to your dataset.</p>
+          <div class="mini-tags"><span>Scikit-Learn</span><span>PyTorch</span><span>NLP</span><span>EDA</span><span>Regression</span><span>Clustering</span></div>
+        </article>
+
+        <article class="service-card glass reveal" data-tilt>
+          <div class="service-icon"><i class="fa-solid fa-database"></i></div>
+          <h3>Real-Time Data Pipelines</h3>
+          <p>Sub-second event streaming, webhook listeners, and automated database sync with zero cloud storage overhead.</p>
+          <div class="mini-tags"><span>FastAPI</span><span>SSE</span><span>Webhooks</span><span>SQLite</span><span>Docker</span><span>Meta Graph API</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== INDUSTRIES SERVED ===== -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-eyebrow"><i class="fa-solid fa-layer-group"></i> Real-World Impact</span>
+        <h2>Industries <span class="grad-text">I've Built For</span></h2>
+        <p>Production AI assistants and automation systems deployed across diverse domains.</p>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-card glass reveal" data-tilt>
+          <div class="service-icon"><i class="fa-solid fa-magnifying-glass-location"></i></div>
+          <h3>Local Business Discovery</h3>
+          <p>Conversational search &amp; directory assistants (like <strong>Just Ask Anything</strong>) helping users find and connect with local businesses.</p>
+        </div>
+
+        <div class="service-card glass reveal" data-tilt>
+          <div class="service-icon"><i class="fa-solid fa-heart-pulse"></i></div>
+          <h3>Healthcare &amp; Ayurveda</h3>
+          <p>Domain-specific healthcare chatbots (like <strong>Ayurveda Maharshi</strong>) for wellness guidance, remedy info, and 24/7 patient support.</p>
+        </div>
+
+        <div class="service-card glass reveal" data-tilt>
+          <div class="service-icon"><i class="fa-solid fa-bottle-droplet"></i></div>
+          <h3>Dairy &amp; Retail Delivery</h3>
+          <p>Order-handling AI assistants &amp; backend automation (like <strong>Milk Junction</strong>) streamlining daily deliveries and customer support.</p>
+        </div>
+
+        <div class="service-card glass reveal" data-tilt>
+          <div class="service-icon"><i class="fa-solid fa-share-nodes"></i></div>
+          <h3>Social &amp; Content Automation</h3>
+          <p>Cross-platform publishing hubs &amp; real-time Meta/Webhook sync pipelines (<strong>Omni Social Publisher</strong>, <strong>InstaSync Hub</strong>).</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS ===== -->
+  <section class="section" id="projects">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-eyebrow"><i class="fa-solid fa-layer-group"></i> My Work</span>
+        <h2>Projects &amp; <span class="grad-text">Case Studies</span></h2>
+        <p>Real systems, real results across AI agents, chatbots, and automation.</p>
+      </div>
+
+      <div class="filter-bar reveal" id="filterBar">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="chatbot">AI Chatbots</button>
+        <button class="filter-btn" data-filter="automation">Workflows</button>
+        <button class="filter-btn" data-filter="rag">Data &amp; RAG</button>
+        <button class="filter-btn" data-filter="leadgen">Lead Generation</button>
+      </div>
+
+      <div class="projects-grid" id="projectsGrid">
+        <article class="project-card glass reveal" data-tilt data-cat="automation">
+          <div class="card-visual grad-1"><i class="fa-solid fa-share-nodes"></i></div>
+          <div class="card-body">
+            <div class="tags"><span>Python</span><span>FastAPI</span><span>LLMs</span><span>Meta/Twitter APIs</span></div>
+            <h3>Omni Social Publisher</h3>
+            <p>Automated cross-platform social publishing system orchestrating multi-channel distribution from a single hub. Uses Generative AI for platform-specific captions, hashtags, and queues — boosting turnaround speed by 70%.</p>
+            <div class="card-links">
+              <a href="https://github.com/Vikrampawar333" target="_blank" rel="noopener">GitHub <i class="fa-brands fa-github"></i></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card glass reveal" data-tilt data-cat="chatbot">
+          <div class="card-visual grad-2"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+          <div class="card-body">
+            <div class="tags"><span>Python</span><span>LangChain</span><span>Diffusion</span><span>Hugging Face</span></div>
+            <h3>Image Generation Agent</h3>
+            <p>Autonomous text-to-image AI agent using prompt optimization and latent diffusion pipelines. Features iterative refinement loops, negative prompt filtering, and parameter tuning — reducing manual revisions by 60%.</p>
+            <div class="card-links">
+              <a href="https://github.com/Vikrampawar333" target="_blank" rel="noopener">GitHub <i class="fa-brands fa-github"></i></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card glass reveal" data-tilt data-cat="automation">
+          <div class="card-visual grad-3"><i class="fa-brands fa-instagram"></i></div>
+          <div class="card-body">
+            <div class="tags"><span>Python</span><span>Meta Graph API</span><span>Webhooks</span><span>SSE</span></div>
+            <h3>InstaSync Hub (Insta to Web Post)</h3>
+            <p>Full-stack real-time platform syncing Instagram Posts, Reels, and comments directly to web feeds with zero cloud storage costs. Uses Meta Webhooks, SSE, and SQLite local caching for sub-second sync latency.</p>
+            <div class="card-links">
+              <a href="https://github.com/Vikrampawar333" target="_blank" rel="noopener">GitHub <i class="fa-brands fa-github"></i></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card glass reveal" data-tilt data-cat="chatbot">
+          <div class="card-visual grad-4"><i class="fa-solid fa-magnifying-glass-location"></i></div>
+          <div class="card-body">
+            <div class="tags"><span>AI Assistant</span><span>Local Discovery</span><span>NLP</span></div>
+            <h3>Just Ask Anything — Business Finder</h3>
+            <p>AI assistant chatbot for a Justdial-style local business discovery platform, helping users search, filter, and connect with businesses across web and app.</p>
+            <div class="card-links">
+              <a href="#contact">Request Demo <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card glass reveal" data-tilt data-cat="chatbot">
+          <div class="card-visual grad-1"><i class="fa-solid fa-heart-pulse"></i></div>
+          <div class="card-body">
+            <div class="tags"><span>Healthcare AI</span><span>Chatbot</span><span>RAG</span></div>
+            <h3>Ayurveda Maharshi — Healthcare Bot</h3>
+            <p>Domain-specific Ayurvedic healthcare assistant chatbot built to handle wellness queries, product/remedy guidance, and 24/7 patient support.</p>
+            <div class="card-links">
+              <a href="#contact">Request Demo <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card glass reveal" data-tilt data-cat="automation">
+          <div class="card-visual grad-2"><i class="fa-solid fa-bottle-droplet"></i></div>
+          <div class="card-body">
+            <div class="tags"><span>AI Assistant</span><span>Automation</span><span>Dairy &amp; Retail</span></div>
+            <h3>Milk Junction — Bot &amp; Automation</h3>
+            <p>AI assistant chatbot and workflow automation system for a dairy &amp; delivery business, streamlining customer orders, inquiries, and daily operations.</p>
+            <div class="card-links">
+              <a href="#contact">Request Demo <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card glass reveal" data-tilt data-cat="chatbot">
+          <div class="card-visual grad-1"><i class="fa-solid fa-headset"></i></div>
+          <div class="card-body">
+            <div class="tags"><span>OpenAI</span><span>n8n</span><span>WhatsApp</span></div>
+            <h3>AI Customer Support Agent</h3>
+            <p>GPT-4 chatbot trained on company docs that auto-resolves ~70% of support tickets, 24/7. Escalates edge cases to humans with full context.</p>
+            <div class="card-links">
+              <a href="#contact">Request Demo <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card glass reveal" data-tilt data-cat="automation">
+          <div class="card-visual grad-2"><i class="fa-brands fa-whatsapp"></i></div>
+          <div class="card-body">
+            <div class="tags"><span>Make.com</span><span>GPT-4</span><span>CRM</span></div>
+            <h3>WhatsApp Sales Funnel</h3>
+            <p>Automated lead qualification + instant AI replies pushed into HubSpot. Cut response time from hours to seconds, 3x conversions.</p>
+            <div class="card-links">
+              <a href="#contact">Request Demo <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card glass reveal" data-tilt data-cat="rag">
+          <div class="card-visual grad-3"><i class="fa-solid fa-book-open-reader"></i></div>
+          <div class="card-body">
+            <div class="tags"><span>LangChain</span><span>Pinecone</span><span>Slack</span></div>
+            <h3>RAG Knowledge Base Assistant</h3>
+            <p>"Chat with your company wiki" — 500+ docs embedded, semantic search + cited answers inside Slack. Onboarding time cut by 40%.</p>
+            <div class="card-links">
+              <a href="#contact">Request Demo <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card glass reveal" data-tilt data-cat="rag">
+          <div class="card-visual grad-4"><i class="fa-solid fa-file-invoice"></i></div>
+          <div class="card-body">
+            <div class="tags"><span>Python</span><span>OCR</span><span>GPT</span></div>
+            <h3>Invoice Extraction Pipeline</h3>
+            <p>Reads 10,000+ invoices/month with 98% field-level accuracy. Fully replaced a manual data-entry workflow across 3 departments.</p>
+            <div class="card-links">
+              <a href="#contact">Request Demo <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card glass reveal" data-tilt data-cat="leadgen">
+          <div class="card-visual grad-2"><i class="fa-brands fa-linkedin"></i></div>
+          <div class="card-body">
+            <div class="tags"><span>Scraping</span><span>OpenAI</span><span>Sheets</span></div>
+            <h3>LinkedIn Lead-Gen Engine</h3>
+            <p>Scrapes prospects, enriches data, and writes AI-personalized outreach. 200+ qualified conversations generated in month one.</p>
+            <div class="card-links">
+              <a href="#contact">Request Demo <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card glass reveal" data-tilt data-cat="automation">
+          <div class="card-visual grad-1"><i class="fa-solid fa-envelope-open-text"></i></div>
+          <div class="card-body">
+            <div class="tags"><span>Zapier</span><span>OpenAI</span><span>Gmail</span></div>
+            <h3>Smart Email Triage System</h3>
+            <p>Classifies incoming email, drafts replies in the right tone, and routes urgent threads to Slack. Saves ~15 hours/week.</p>
+            <div class="card-links">
+              <a href="#contact">Request Demo <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="empty-note" id="emptyNote" hidden>No projects in this category yet.</div>
+    </div>
+  </section>
+
+  <!-- ===== HOW I WORK ===== -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-eyebrow"><i class="fa-solid fa-gears"></i> Process</span>
+        <h2>How I <span class="grad-text">Ship Systems</span></h2>
+        <p>From idea to production in four focused steps.</p>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-card glass reveal" data-tilt>
+          <div class="service-icon"><i class="fa-solid fa-compass"></i></div>
+          <h3>01. Discovery &amp; Audit</h3>
+          <p>We map out your manual bottlenecks, data sources, and exact business goals.</p>
+        </div>
+
+        <div class="service-card glass reveal" data-tilt>
+          <div class="service-icon"><i class="fa-solid fa-diagram-project"></i></div>
+          <h3>02. System Architecture</h3>
+          <p>I design the LLM, RAG, or API/webhook pipeline for reliability, speed, and low cost.</p>
+        </div>
+
+        <div class="service-card glass reveal" data-tilt>
+          <div class="service-icon"><i class="fa-solid fa-code"></i></div>
+          <h3>03. Build &amp; Integrate</h3>
+          <p>Clean Python/FastAPI backends, custom AI agents, and seamless web/app/CRM integration.</p>
+        </div>
+
+        <div class="service-card glass reveal" data-tilt>
+          <div class="service-icon"><i class="fa-solid fa-rocket"></i></div>
+          <h3>04. Launch &amp; Optimize</h3>
+          <p>Production deployment with real-time monitoring, edge-case handling, and ongoing support.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-eyebrow"><i class="fa-regular fa-paper-plane"></i> Contact</span>
+        <h2>Let's <span class="grad-text">Talk</span></h2>
+        <p>Tell me what's eating your time — I'll tell you how to automate it.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h2 class="reveal">Got a project in <span class="grad-text">mind?</span></h2>
+          <p class="reveal">
+            Whether it's a full AI automation system or a simple "can this be automated?" question —
+            my inbox is open. I usually reply within 24 hours.
+          </p>
+
+          <a href="mailto:pawarvicky442@gmail.com" class="info-card glass reveal" data-tilt>
+            <span class="info-icon"><i class="fa-regular fa-envelope"></i></span>
+            <div><strong>Email</strong><span>pawarvicky442@gmail.com</span></div>
+          </a>
+
+          <a href="tel:+919657961333" class="info-card glass reveal" data-tilt>
+            <span class="info-icon"><i class="fa-solid fa-phone"></i></span>
+            <div><strong>Phone / WhatsApp</strong><span>+91 9657961333</span></div>
+          </a>
+
+          <div class="info-card glass reveal" data-tilt>
+            <span class="info-icon"><i class="fa-solid fa-location-dot"></i></span>
+            <div><strong>Location</strong><span>Pune, India · Remote worldwide</span></div>
+          </div>
+
+          <div class="info-card glass reveal" data-tilt>
+            <span class="info-icon"><i class="fa-regular fa-clock"></i></span>
+            <div><strong>Response Time</strong><span>Usually within 24 hours</span></div>
+          </div>
+
+          <div class="contact-socials reveal">
+            <a href="https://linkedin.com/in/vikram-pawar333" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="https://github.com/Vikrampawar333" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="mailto:pawarvicky442@gmail.com" aria-label="Email"><i class="fa-regular fa-envelope"></i></a>
+            <a href="tel:+919657961333" aria-label="Phone"><i class="fa-solid fa-phone"></i></a>
+          </div>
+        </div>
+
+        <form class="contact-form glass reveal" id="contactForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" placeholder="John Doe" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Your Email</label>
+              <input type="email" id="email" name="email" placeholder="john@company.com" required />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="subject">What do you need?</label>
+            <select id="subject" name="subject">
+              <option value="AI Chatbot / Agent">AI Chatbot / Agent</option>
+              <option value="Workflow Automation">Workflow Automation</option>
+              <option value="RAG / Knowledge Base">RAG / Knowledge Base</option>
+              <option value="API Integration / Custom Script">API Integration / Custom Script</option>
+              <option value="Something Else">Something Else</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Project Details</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell me about your business, the process you want to automate, tools you currently use..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-lg btn-block">
+            <i class="fa-regular fa-paper-plane"></i> Send Message
+          </button>
+          <p class="form-note" id="formNote">
+            <i class="fa-solid fa-circle-info"></i> This opens your email app with the message pre-filled.
+          </p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <a href="#home" class="logo">Vikram<span class="grad-text">.ai</span></a>
+        <div class="footer-links">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#services">Services</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div class="footer-socials">
+          <a href="https://linkedin.com/in/vikram-pawar333" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="https://github.com/Vikrampawar333" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+          <a href="mailto:pawarvicky442@gmail.com" aria-label="Email"><i class="fa-regular fa-envelope"></i></a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span id="year"></span> Vikram. Built with ⚡ and too much chai.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Libs -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <!-- Scripts -->
+  <script src="js/hero3d.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
