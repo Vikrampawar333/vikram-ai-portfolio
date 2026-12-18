@@ -301,10 +301,10 @@ document.addEventListener("DOMContentLoaded", () => {
   widget.innerHTML = `
     <div class="chat-header">
       <div class="chat-header-info">
-        <div class="chat-logo">V.AI</div>
+        <div class="chat-logo"><img src="assets/vikram.jpg" alt="Vikram Pawar" /></div>
         <div>
-          <h4>Vikram.ai Assistant</h4>
-          <span>Ask about projects, skills &amp; hiring</span>
+          <h4>Vikram Pawar Assistant</h4>
+          <span><span class="chat-status-dot"></span>Online · Ask anything</span>
         </div>
       </div>
       <button class="chat-close" aria-label="Close chat"><i class="fa-solid fa-xmark"></i></button>
